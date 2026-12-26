@@ -57,5 +57,11 @@
 	"tipo": "educacao",
 	"nome": "Coursera",
 	"url": "https://www.coursera.org/"
+  },
+
+  {
+	"tipo": "educacao",
+	"nome": "Matlack Merge PDF",
+	"url": "https://matlack.io/pdf-tools/merge-pdf"
   }
 ]
